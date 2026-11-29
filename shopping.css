@@ -1,0 +1,7 @@
+/* Lien shopping toujours visible dans l'en-tête, sur ordinateur et mobile. */
+.shopping-link{display:inline-flex;align-items:center;gap:8px;margin-left:auto;margin-right:14px;padding:10px 15px;border-radius:999px;background:var(--ink);color:#fff;font-size:10px;font-weight:700;letter-spacing:.2px;white-space:nowrap;transition:background .2s,transform .2s}
+.shopping-link:hover{background:#526b49;transform:translateY(-1px)}
+.shopping-icon{font-size:15px;line-height:10px;transform:rotate(-25deg)}
+.shopping-arrow{color:var(--lime);font-size:14px}
+@media(max-width:620px){.header{display:flex;gap:7px}.header .brand{margin-right:auto}.menu{position:relative;right:auto;left:auto;order:2;flex:0 0 32px;width:32px;height:34px}.menu span{left:6px}.shopping-link{order:3;margin:0;padding:9px 10px;gap:5px;font-size:9px}.shopping-icon{display:none}.shopping-arrow{font-size:12px}.cart-trigger{order:4;padding:7px 9px;white-space:nowrap}.header nav{order:5}}
+@media(max-width:370px){.header{padding-left:3%;padding-right:3%;gap:5px}.brand{gap:5px}.brand img{width:32px;height:32px}.brand strong{font-size:14px}.shopping-link{padding:8px;font-size:8px}.cart-trigger{padding:6px 7px;font-size:8px}.cart-trigger span{margin-left:3px;width:17px;height:17px}}
