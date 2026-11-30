@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title"><title id="title">Mathilde Paysage</title><circle cx="50" cy="50" r="48" fill="#d8aa83"/><path d="M50 78V38" fill="none" stroke="#283c37" stroke-width="2.8" stroke-linecap="round"/><path d="M50 55C34 53 27 43 29 29c15 2 24 10 21 26Z" fill="#283c37"/><path d="M50 47c1-15 10-23 23-24-1 14-9 23-23 24Z" fill="#283c37"/><path d="M50 67c-11-1-17-7-18-17 10 1 17 6 18 17Zm1-9c1-10 7-16 17-18 0 10-6 17-17 18Z" fill="#69796b"/><path d="M38 78h24" fill="none" stroke="#283c37" stroke-width="2" stroke-linecap="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="logo-title logo-description">
+  <title id="logo-title">Emblème Mathilde Paysage</title>
+  <desc id="logo-description">Un soleil se lève derrière deux feuilles et dessine un M stylisé dans un jardin.</desc>
+  <circle cx="50" cy="50" r="47" fill="#283c37"/>
+  <circle cx="50" cy="50" r="43.5" fill="none" stroke="#d8aa83" stroke-width="1"/>
+  <path d="M23 66c0-15 12-27 27-27s27 12 27 27" fill="none" stroke="#d8aa83" stroke-width="2" stroke-linecap="round"/>
+  <path d="M31 65V47l11 12 8-10 8 10 11-12v18" fill="none" stroke="#fbf7f0" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M49 38c-1-11 5-19 16-22 1 11-5 19-16 22Z" fill="#a9b69a"/>
+  <path d="M48 38c-10-2-15-9-15-19 10 1 16 7 15 19Z" fill="#d8aa83"/>
+  <path d="M50 38v-9" fill="none" stroke="#fbf7f0" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M35 74h30" fill="none" stroke="#d8aa83" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="50" cy="27" r="2" fill="#fbf7f0"/>
+</svg>
