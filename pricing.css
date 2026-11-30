@@ -1,0 +1,3 @@
+/* Présentation des prix découverte : valeurs à valider avant mise en vente réelle. */
+.price-stack{display:flex;flex-direction:column;gap:3px}.price-stack del{font-size:9px;color:#92988f;font-weight:400}.product-price{color:#a15337}.product-tag{background:#e8a47a!important;color:#412619;font-weight:700}.product-buy{align-items:center}.shop-benefits{border-top:1px solid var(--line);margin-top:22px}.shop-disclaimer{max-width:900px;font-size:9px;line-height:1.75}.shop-disclaimer strong{color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.product-card,.add-button{transition:none}}
